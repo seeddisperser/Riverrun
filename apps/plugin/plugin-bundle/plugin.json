@@ -1,0 +1,11 @@
+{
+  "name": "riverrun",
+  "displayName": "Riverrun",
+  "version": "0.1.0",
+  "description": "Spatial exploration canvas for collaborating with humans and GPT/Gemini models alongside Antigravity chat.",
+  "suggestedPrompts": [
+    "Open the Riverrun canvas and show me our current children's book direction",
+    "Add two gentle bedtime scene ideas to the Riverrun workspace as proposed documents",
+    "Compare a GPT and Gemini variation of our opening spread draft"
+  ]
+}

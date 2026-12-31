@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "riverrun": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server/index.js"],
+      "env": {
+        "RIVERRUN_SERVER_URL": "http://localhost:4310",
+        "RIVERRUN_APP_HTML": "${PLUGIN_ROOT}/dist/app/index.html"
+      }
+    }
+  }
+}

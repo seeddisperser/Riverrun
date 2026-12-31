@@ -1,0 +1,21 @@
+{
+  "name": "riverrun",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Spatial workspace for exploratory human-agent collaboration",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/shared && npm run build --workspace=apps/server && npm run build --workspace=apps/plugin && npm run build --workspace=apps/desktop",
+    "typecheck": "npm run typecheck --workspace=packages/shared && npm run typecheck --workspace=apps/server && npm run typecheck --workspace=apps/plugin && npm run typecheck --workspace=apps/desktop",
+    "dev:server": "npm run dev --workspace=apps/server",
+    "dev:desktop": "npm run dev --workspace=apps/desktop",
+    "build:plugin": "npm run build --workspace=apps/plugin",
+    "test": "npm run test --workspace=packages/shared && npm run test --workspace=apps/server"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
